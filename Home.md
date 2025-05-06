@@ -5,7 +5,7 @@
 Site que irá apresentar pontos de localização para doações: roupas, doação de sangue, doação de animais, doações de serviços e serviços públicos gratuitos.
 
 **Problema:**
-Um dos problemas sobre a falta de dotações, está diretamente ligada a ausência de informação para onde destinar essas doações ou os lugares específicos que recebem algumas doações, pois ao doar para um lugar específico que pode distribuir, garante que mais pessoas sejam beneficiadas.
+Um dos problemas sobre a falta de doações, está diretamente ligada a ausência de informação para onde destinar essas doações ou os lugares específicos que recebem algumas doações, pois ao doar para um lugar específico que pode distribuir, garante que mais pessoas sejam beneficiadas.
 
 **Solução:**
 Foi pensando nesse problema, que foi idealizado um site que hospede as informações de lugares que recebem doações/esteja doando, com localizações e informações específicas. Com o intuito que os itens doados sejam melhor distribuídos.
