@@ -4,7 +4,7 @@
 **Site:** +Cuidado.
 Site que irá apresentar pontos de localização para doações: roupas, doação de sangue, doação de animais, doações de serviços e serviços públicos gratuitos.
 
-**Problema: **
+**Problema:**
 Um dos problemas sobre a falta de dotações, está diretamente ligada a ausência de informação para onde destinar essas doações ou os lugares específicos que recebem algumas doações, pois ao doar para um lugar específico que pode distribuir, garante que mais pessoas sejam beneficiadas.
 
 **Solução:**
