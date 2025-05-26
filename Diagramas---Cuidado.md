@@ -1,5 +1,5 @@
 ### Diagramas do Projeto +Cuidado
-    Os Diagramas são ferramentas muito importantes na modelagem de ideias de negócios, a partir disso, foi utilizado duas dessas ferramentas. O Diagrama de Casos de Uso e o Diagrama de Atividades, foi utilizado para modelar a ideia do site +Cuidado.
+Os Diagramas são ferramentas muito importantes na modelagem de ideias de negócios, a partir disso, foi utilizado duas dessas ferramentas. O Diagrama de Casos de Uso e o Diagrama de Atividades, foi utilizado para modelar a ideia do site +Cuidado.
 Modelagem do seguinte segmento: doador tem interesse em doar > leva itens a ser doados para um ponto de doação > ponto de doação recebe esses itens > faz separação desses itens > destina doação ao beneficiado que procura o local de doação > beneficiado procura local de doação > recebe doação.
 
 
