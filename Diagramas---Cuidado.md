@@ -8,11 +8,14 @@ Modelagem do seguinte segmento: doador tem interesse em doar > leva itens a ser 
 
 
 - ## Diagrama Casos de Uso
-![Captura de tela 2025-05-26 002858](https://github.com/user-attachments/assets/d94080e9-abc2-477f-b771-bb9e1efb7cdd)
+![UseCase Diagram 1](https://github.com/user-attachments/assets/0afe6b89-0331-4fcc-baa5-3dea9ca5bea1)
+
+
 
  
 
 
 - ## Diagrama de Atividades
-![Captura de tela 2025-05-26 002930](https://github.com/user-attachments/assets/1f368cc6-101a-4888-ab08-d20cd3cac793)
+![activity Diagrama 1](https://github.com/user-attachments/assets/e310b22a-c037-46b5-9061-7e9dbec69d7e)
+
 
