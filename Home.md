@@ -1,14 +1,14 @@
-# +Cuidado
+# +Cuidado🫂
 
 ## Informações Projeto:
 **Site:** +Cuidado.
-Site que irá apresentar pontos de localização para doações: roupas, doação de sangue, doação de animais, doações de serviços e serviços públicos gratuitos.
+O +Cuidado irá informar e apresentar os pontos de localização para doações: roupas, doação de animais, doações de serviços e serviços públicos gratuitos. Esse serviço é destinado tanto aos interessados em doar, quanto aos beneficiados dessas doações.
 
 **Problema:**
-Um dos problemas sobre a falta de doações, está diretamente ligada a ausência de informação para onde destinar essas doações ou os lugares específicos que recebem algumas doações, pois ao doar para um lugar específico que pode distribuir, garante que mais pessoas sejam beneficiadas.
+Um dos problemas sobre a falta de doações e pouco acesso ao recursos gratuitos, está diretamente ligada a ausência de informações sobre onde destinar essas doações ou os lugares específicos que recebem doações, pois ao doar para um lugar específico responsável por triagem, garante que mais pessoas sejam beneficiadas com essas doações, e que esses beneficiados recebam esses serviços.
 
 **Solução:**
-Foi pensando nesse problema, que foi idealizado um site que hospede as informações de lugares que recebem doações/esteja doando, com localizações e informações específicas. Com o intuito que os itens doados sejam melhor distribuídos e informações sobre esse pontos de doações seja disseminada.
+Foi pensando nesse problema, que foi idealizado um site que hospede as informações de lugares que recebem doações/esteja doando, com localizações e informações específicas. Com o intuito que os itens doados sejam melhor distribuídos, e as informações sobre esse pontos de doações seja disseminada, com o objetivo principal que a doação se torne um ato cada vez mais comum e com isso o cuidado e empatia também.
 
 
 * Requisitos Funcionais:
