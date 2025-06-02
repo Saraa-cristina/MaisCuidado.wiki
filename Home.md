@@ -1,6 +1,6 @@
-**# +Cuidado🫂**
+# +Cuidado🫂
 
-**## Informações do Projeto:**
+## Informações do Projeto:
 O +Cuidado irá informar e apresentar os pontos de localização para doações: roupas, doação de animais, doações de serviços e serviços públicos gratuitos. Esse serviço é destinado tanto aos interessados em doar, quanto aos beneficiados dessas doações.
 
 
