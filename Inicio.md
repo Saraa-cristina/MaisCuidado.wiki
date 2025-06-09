@@ -29,3 +29,18 @@ Foi pensando nesse problema, que foi idealizado um site que hospeda as informaç
 3. O sistema deve possuir um respostas de processamento muito rápido, pois são apresentações simples.
 4. O sistema deve ser confiável e eficaz.
 5. O sistema deve ser conciliado com o google maps.
+
+***
+## Diagramas do Projeto +Cuidado:
+Os Diagramas são ferramentas muito importantes na modelagem de ideias de negócios, a partir disso, foi utilizado duas dessas ferramentas. O Diagrama de Casos de Uso e o Diagrama de Atividades, foi utilizado para modelar a ideia do site +Cuidado.
+
+* Modelagem do segmento: doador tem interesse em doar > leva itens a ser doados para um ponto de doação > ponto de doação recebe esses itens > faz separação desses itens > destina doação ao beneficiado que procura o local de doação > beneficiado procura local de doação > recebe doação.
+
+**Diagrama de Casos de Uso:**
+![UseCase Diagram 1](https://github.com/user-attachments/assets/8689e3a3-8407-4d59-b97a-648a054d2e56)
+
+
+**Diagrama de Atividades**
+![Design sem nome (1)](https://github.com/user-attachments/assets/b7e5bdf6-21b9-4dee-9510-bcf24c9fcc2b)
+
+
