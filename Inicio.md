@@ -46,3 +46,4 @@ Os Diagramas são ferramentas muito importantes na modelagem de ideias de negóc
 ![Design sem nome (1)](https://github.com/user-attachments/assets/b7e5bdf6-21b9-4dee-9510-bcf24c9fcc2b)
 
 
+### Diagrama de Classes:
