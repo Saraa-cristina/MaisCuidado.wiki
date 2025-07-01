@@ -48,3 +48,5 @@ Os Diagramas são ferramentas muito importantes na modelagem de ideias de negóc
 
 * ### Diagrama de Classes:
 O diagrama de classes representa visualmente a estrutura e as relações entre as classes do projeto +Cuidado. Esse diagrama mostra como as classes são definidas, seus atributos (dados) e operações (métodos). O diagrama de classes é crucial para a modelagem orientada a objetos, ajudando a entender melhor a estrutura de criação do projeto +Cuidado.
+
+![Captura de tela 2025-07-01 011839](https://github.com/user-attachments/assets/79c8b5c9-6ba5-4f51-bbe3-8d0af5b1c4cf)
