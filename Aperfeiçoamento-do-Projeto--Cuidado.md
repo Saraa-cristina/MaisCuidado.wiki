@@ -6,6 +6,7 @@ O diagrama de classes representa visualmente a estrutura e as relações entre a
 
 * ## Mermaid do Diagrama de Classes:
 
+
 classDiagram
     class DOACAO {
         +id: int
